@@ -1,16 +1,30 @@
-## Hi there 👋
+### Kalash Maheshwari
 
-<!--
-**KalashMaheshwari/KalashMaheshwari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer building practical web applications, developer tools, and automated workflows across Python, TypeScript, and JavaScript.
 
-Here are some ideas to get you started:
+Focused on clean architecture, reliable backend systems, and straightforward user interfaces—from civic issue tracking (`civicfix`) and documentation tooling (`GitScribe`) to healthcare navigation (`CareCompass`) and workflow automation (`Actioned`).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Core Stack
+
+* **Languages:** Python, TypeScript, JavaScript, SQL
+* **Backend & Automation:** Node.js, FastAPI / Flask, REST APIs, Git workflows
+* **Frontend:** React, Next.js, HTML/CSS, Tailwind CSS
+
+---
+
+### Metrics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=KalashMaheshwari&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&hide_rank=true" alt="KalashMaheshwari GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KalashMaheshwari&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" alt="Top Languages" height="165" />
+</p>
+
+---
+
+### Connect
+
+* **GitHub:** [github.com/KalashMaheshwari](https://github.com/KalashMaheshwari)
+* **Portfolio / Website:** [your-domain.com](https://your-domain.com)
+* **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
