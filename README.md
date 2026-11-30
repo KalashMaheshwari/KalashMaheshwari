@@ -26,5 +26,5 @@ Focused on clean architecture, reliable backend systems, and straightforward use
 ### Connect
 
 * **GitHub:** [github.com/KalashMaheshwari](https://github.com/KalashMaheshwari)
-* **Portfolio / Website:** [your-domain.com](https://your-domain.com)
-* **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
+* **Portfolio / Website:** [Kalashmaheshwari.netlify.app](https://kalashmaheshwari.netlify.app/)
+* **LinkedIn:** [linkedin.com/in/kalash-maheshwari-7143b0372/](https://www.linkedin.com/in/kalash-maheshwari-7143b0372/)
